@@ -1,0 +1,20 @@
+{
+  "name": "resume-iq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered resume screener — React + Express + Claude",
+  "scripts": {
+    "dev":        "concurrently \"pnpm dev:server\" \"pnpm dev:client\"",
+    "dev:client": "pnpm --filter @resume-iq/client dev",
+    "dev:server": "pnpm --filter @resume-iq/server dev",
+    "build":      "pnpm -r build",
+    "typecheck":  "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
